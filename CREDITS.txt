@@ -1,0 +1,17 @@
+Atelier Norra — concept demo (fictional interior design studio)
+
+Photos: Unsplash License (free for commercial use, no attribution required; credited anyway)
+https://unsplash.com/license
+Downloaded 2026-12-21. All are free (non-Unsplash+) photos. No AI-generated images.
+
+hero.jpg            / @insideweather     / https://unsplash.com/photos/UxqlfigH6oE
+studio-drawing.jpg  / @ryanancill        / https://unsplash.com/photos/nGsVMkRatgM
+room-garden.jpg     / @erikaosberg       / https://unsplash.com/photos/nLqdo69GFy4
+room-kitchen.jpg    / @framesforyourheart / https://unsplash.com/photos/JDBVXignFdA
+room-window.jpg     / @mrrrk_smith       / https://unsplash.com/photos/P6uqpNyXcI4
+room-bay.jpg        / @timothybuck       / https://unsplash.com/photos/psrloDbaZc8
+room-loft.jpg       / @rpnickson         / https://unsplash.com/photos/rEJxpBskj3Q
+mat-linen.jpg       / @mathildelangevin  / https://unsplash.com/photos/LdPzzJcrPLM
+
+Fonts: Instrument Serif, Geist, Geist Mono (SIL Open Font License, via Google Fonts)
+Scripts: Lenis 1.3.32 (MIT)
