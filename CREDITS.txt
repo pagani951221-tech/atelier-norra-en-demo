@@ -1,4 +1,4 @@
-Atelier Norra — concept demo (fictional interior design studio)
+Atelier Norra: fictional demo (interior design studio)
 
 Photos: Unsplash License (free for commercial use, no attribution required; credited anyway)
 https://unsplash.com/license
@@ -13,5 +13,4 @@ room-bay.jpg        / @timothybuck       / https://unsplash.com/photos/psrloDbaZ
 room-loft.jpg       / @rpnickson         / https://unsplash.com/photos/rEJxpBskj3Q
 mat-linen.jpg       / @mathildelangevin  / https://unsplash.com/photos/LdPzzJcrPLM
 
-Fonts: Instrument Serif, Geist, Geist Mono (SIL Open Font License, via Google Fonts)
-Scripts: Lenis 1.3.32 (MIT)
+Font: Familjen Grotesk (SIL Open Font License, via Google Fonts)
