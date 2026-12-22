@@ -2,15 +2,17 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Atelier Norra | Interior design for houses and flats (fictional demo)</title>
 <meta name="description" content="Demo website for a fictional interior design studio: concept projects, a palette tool, sample fees and studio hours. Not a real business.">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#E4E5E1">
+<meta name="theme-color" content="#D8CFC7">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400..700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="preload" as="image" href="img/m-top.jpg" media="(max-width:640px)">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -26,29 +28,30 @@
 </header>
 
 <main id="main">
-  <h1>Interior design for houses and flats</h1>
+  <div class="arch phone" role="img" aria-label="White room with an arch, a dark sofa behind it and low sun across the floor"></div>
+  <h1>Interior design <br class="phone">for houses <br class="phone">and flats</h1>
   <div class="intro">
     <p>We work on one room or a whole home: the plan, the materials, the drawings your builder needs, and the shopping. Most people come to us with one room that has never worked.</p>
-    <p>The five rooms below are concept projects shown with stock photos. None of them was built for a client.</p>
+    <p>The five rooms below are concept projects shown with stock photos. None of them was built for a client. <span class="phone">Tap a photo to see all of it, pinch to look closer.</span></p>
   </div>
 
   <section class="projects" id="projects" aria-label="Concept projects">
     <div class="row row-1">
     <article>
-      <img src="img/room-bay.jpg" alt="Bedroom with a bay window, a white cotton bedspread, a trunk with a globe, large plants and a red patterned rug on oak boards" width="1100" height="1100" fetchpriority="high">
+      <picture><source media="(max-width:640px)" srcset="img/m-bay.jpg" width="1000" height="1100"><img src="img/room-bay.jpg" alt="Bedroom with a bay window, a white cotton bedspread, a trunk with a globe, large plants and a red patterned rug on oak boards" width="1100" height="1100" fetchpriority="high"></picture>
       <h3>Bedroom with a bay window</h3>
       <dl>
-        <div><dt>Size</dt><dd>18 m²</dd></div>
+        <div><dt>Size</dt><dd>18&nbsp;m²</dd></div>
         <div><dt>Materials</dt><dd>Oak strip floor, white cotton, rattan blinds, one old wool rug</dd></div>
         <div><dt>Status</dt><dd>Concept project</dd></div>
       </dl>
       <a class="go" href="#palette" data-room="bedroom" data-mood="warm">Try a warm bedroom palette</a>
     </article>
     <article>
-      <img src="img/room-garden.jpg" alt="Narrow living room with a pale corner sofa, a round oak table and glass doors onto a small courtyard" width="1100" height="1467">
+      <picture><source media="(max-width:640px)" srcset="img/m-garden.jpg" width="820" height="1094"><img src="img/room-garden.jpg" alt="Narrow living room with a pale corner sofa, a round oak table and glass doors onto a small courtyard" width="1100" height="1467"></picture>
       <h3>Living room onto a courtyard</h3>
       <dl>
-        <div><dt>Size</dt><dd>21 m², only 3.1 m wide</dd></div>
+        <div><dt>Size</dt><dd>21&nbsp;m², only 3.1&nbsp;m wide</dd></div>
         <div><dt>Materials</dt><dd>Grey boards, pale linen, round oak table</dd></div>
         <div><dt>Status</dt><dd>Concept project</dd></div>
       </dl>
@@ -60,7 +63,7 @@
       <div>
         <h3>Oak and black stone kitchen</h3>
         <dl>
-          <div><dt>Size</dt><dd>16 m² with an island</dd></div>
+          <div><dt>Size</dt><dd>16&nbsp;m² with an island</dd></div>
           <div><dt>Materials</dt><dd>Oak veneer, honed black granite, brushed steel</dd></div>
           <div><dt>Status</dt><dd>Concept project</dd></div>
         </dl>
@@ -70,24 +73,25 @@
     </article>
     <div class="row row-2">
     <article>
-      <img src="img/room-loft.jpg" alt="Double-height living room at dusk with a large corner sofa and one lit floor lamp" width="1100" height="1650" loading="lazy">
+      <picture><source media="(max-width:640px)" srcset="img/m-loft.jpg" width="720" height="1080"><img src="img/room-loft.jpg" alt="Double-height living room at dusk with a large corner sofa and one lit floor lamp" width="1100" height="1650" loading="lazy"></picture>
       <h3>Double-height living room</h3>
       <dl>
-        <div><dt>Size</dt><dd>34 m², 5.2 m high</dd></div>
+        <div><dt>Size</dt><dd>34&nbsp;m², 5.2&nbsp;m high</dd></div>
         <div><dt>Materials</dt><dd>Brown-grey limewash, wool, jute</dd></div>
         <div><dt>Status</dt><dd>Concept project</dd></div>
       </dl>
     </article>
     <article>
-      <img src="img/room-window.jpg" alt="Old timber window with open books on the ledge and trees outside" width="1100" height="1650" loading="lazy">
+      <picture><source media="(max-width:640px)" srcset="img/m-window.jpg" width="720" height="1080"><img src="img/room-window.jpg" alt="Old timber window with open books on the ledge and trees outside" width="1100" height="1650" loading="lazy"></picture>
       <h3>Reading window</h3>
       <dl>
-        <div><dt>Size</dt><dd>A ledge, 1.8 m long</dd></div>
+        <div><dt>Size</dt><dd>A ledge, 1.8&nbsp;m long</dd></div>
         <div><dt>Materials</dt><dd>Repaired pine frame, new deep sill</dd></div>
         <div><dt>Status</dt><dd>Concept project</dd></div>
       </dl>
     </article>
     <div class="p-how">
+      <img class="phone" src="img/m-linen-light.jpg" alt="Sun through a window falling on a linen curtain and the back of a sofa" width="1080" height="1296" loading="lazy">
       <h2>How a project runs</h2>
       <p>We start with a visit. It takes about an hour and a half, we measure everything, and we ask dull questions about where the vacuum cleaner lives and who gets up first.</p>
       <p>Two or three weeks later you get a plan with two layouts and a board with the actual materials on it. Keep the board at home for a week and look at it at night with the lamps on. People often change the wall colour at that point.</p>
@@ -169,11 +173,15 @@
       </svg>
     </div>
 
+    <div class="board phone" id="pl-board"></div>
+    <p class="board-foot phone"><span id="pl-name" aria-live="polite">Tap a sample to pick it up</span> <button type="button" id="pl-lamp" aria-pressed="false">Lamps on</button></p>
+
     <ul class="swatches" id="pl-sw" aria-live="polite"></ul>
 
     <div class="pal-out">
       <div>
         <h3 id="pl-weeks"></h3>
+        <div class="run phone" id="pl-run" aria-hidden="true"></div>
         <table class="weeks"><tbody id="pl-tl"></tbody></table>
       </div>
       <div>
@@ -195,7 +203,7 @@
           <tr><th scope="row">Bedroom</th><td data-l="Plan and sample board">$1,100</td><td data-l="With working drawings">$1,800</td><td data-l="Start to finish">$3,300</td><td data-l="Usual time">8 weeks</td></tr>
           <tr><th scope="row">Small office</th><td data-l="Plan and sample board">$900</td><td data-l="With working drawings">$1,500</td><td data-l="Start to finish">$2,600</td><td data-l="Usual time">7 weeks</td></tr>
           <tr><th scope="row">Hall and stairs</th><td data-l="Plan and sample board">$800</td><td data-l="With working drawings">$1,400</td><td data-l="Start to finish">$2,400</td><td data-l="Usual time">6 weeks</td></tr>
-          <tr><th scope="row">Whole flat, up to 80 m²</th><td data-l="Plan and sample board">$3,900</td><td data-l="With working drawings">$7,200</td><td data-l="Start to finish">$13,500</td><td data-l="Usual time">5 to 6 months</td></tr>
+          <tr><th scope="row">Whole flat, up to 80&nbsp;m²</th><td data-l="Plan and sample board">$3,900</td><td data-l="With working drawings">$7,200</td><td data-l="Start to finish">$13,500</td><td data-l="Usual time">5 to 6 months</td></tr>
           <tr><th scope="row">One visit, no drawings</th><td data-l="One visit" colspan="3">$180 for an hour and a half at your home, taken off the fee if you go ahead</td><td data-l="Usual time">Same week</td></tr>
         </tbody>
       </table>
@@ -203,7 +211,7 @@
   </section>
 
   <section class="studio" id="studio">
-    <img src="img/studio-drawing.jpg" alt="Person drawing a floor plan by hand at a wooden desk" width="1100" height="1651" loading="lazy">
+    <picture><source media="(max-width:640px)" srcset="img/m-drawing.jpg" width="1000" height="1080"><img src="img/studio-drawing.jpg" alt="Person drawing a floor plan by hand at a wooden desk" width="1100" height="1651" loading="lazy"></picture>
     <div>
       <h2>Visit the studio</h2>
       <p>First meetings are an hour at the studio or on a video call. Bring phone photos of the room, taken from each corner, and a rough plan with the length of every wall. If there is a sofa or a table that has to stay, measure that too.</p>
@@ -223,6 +231,11 @@
   <p><strong>Atelier Norra is a fictional demo, not a real business.</strong> The name, address, hours, projects and fees are samples.</p>
   <p>Photos from <a href="https://unsplash.com">Unsplash</a>, listed in CREDITS.txt. Website by <a href="https://heipisinging.com/shop">heipisinging.com</a>.</p>
 </footer>
-<script src="planner.js?v=2" defer></script>
+<dialog class="room" id="room" aria-label="Rooms">
+  <div class="track" tabindex="0"></div>
+  <div class="cap" aria-live="polite"></div>
+  <button type="button" aria-label="Close"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4l16 16M20 4L4 20"/></svg></button>
+</dialog>
+<script src="planner.js?v=3" defer></script>
 </body>
 </html>
