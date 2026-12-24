@@ -1,241 +1,95 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" class="no3d">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Atelier Norra | Interior design for houses and flats (fictional demo)</title>
-<meta name="description" content="Demo website for a fictional interior design studio: concept projects, a palette tool, sample fees and studio hours. Not a real business.">
+<meta name="description" content="Demo website for a fictional interior design studio: a room to try in daylight and lamplight, a palette tool, sample fees and studio hours. Not a real business.">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#D8CFC7">
+<meta name="theme-color" content="#E4E5E1">
+<script>document.documentElement.className='js'+(!self.VideoDecoder||matchMedia('(prefers-reduced-motion:reduce)').matches?' no3d':'')</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400..700&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="img/m-top.jpg" media="(max-width:640px)">
+<script>setTimeout(()=>{const f=document.getElementById('gf');if(f&&!f.sheet){const n=f.cloneNode();n.media='print';n.onload=()=>n.media='all';f.replaceWith(n)}},1200)</script><link id="gf" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400..700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/s0-p.webp" media="(max-aspect-ratio:19/20)">
+<link rel="preload" as="image" href="img/s0.webp" media="(min-aspect-ratio:19/20)">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=8">
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-
-<header class="top">
-  <p class="brand"><a href="#main">Atelier Norra</a> <span>Fictional demo</span></p>
-  <nav aria-label="Main">
-    <a href="#projects">Projects</a>
-    <a href="#palette">Try a palette</a>
-    <a href="#fees">Fees</a>
-    <a href="#studio">Studio</a>
-  </nav>
+<a class="skip" href="#fees">Skip to fees and studio</a>
+<header>
+  <a class="name" href="#top">Atelier Norra <small>Fictional demo</small></a>
+  <nav><a href="#fees">Fees</a><a class="btn" href="#studio">Visit the studio</a></nav>
 </header>
-
-<main id="main">
-  <div class="arch phone" role="img" aria-label="White room with an arch, a dark sofa behind it and low sun across the floor"></div>
-  <h1>Interior design <br class="phone">for houses <br class="phone">and flats</h1>
-  <div class="intro">
-    <p>We work on one room or a whole home: the plan, the materials, the drawings your builder needs, and the shopping. Most people come to us with one room that has never worked.</p>
-    <p>The five rooms below are concept projects shown with stock photos. None of them was built for a client. <span class="phone">Tap a photo to see all of it, pinch to look closer.</span></p>
+<main id="top">
+<section class="show" aria-label="One room, from bare walls to evening">
+  <div class="pin">
+    <picture class="still"><source srcset="img/s0-p.webp" media="(max-aspect-ratio:19/20)"><img src="img/s0.webp" alt="" width="1600" height="1000"></picture>
+    <canvas role="img" aria-label="A model of a living room, open on two sides: tall window with linen curtains, green sofa, oak floor, bookcase and an olive tree. The sun comes in through the window and moves with the time of day."></canvas>
+    <ol class="caps">
+      <li class="c0 on" style="--im:url(img/s0.webp);--ip:url(img/s0-p.webp)">
+        <h1>Interior design for houses and flats</h1>
+        <p class="do">Drag across the room to move the sun, from eight in the morning to nine at night.</p><p class="seen">Below is one living room, from the first visit to the evening the lamps go on.</p>
+        <div class="day"><label><span class="vh">Time of day</span><input type="range" id="hour" min="8" max="21" step="0.25" value="9.75" aria-valuetext="9:45"></label><output for="hour" id="clock">9:45</output><button type="button" id="night" class="btn">See it at night</button></div>
+      </li>
+      <li class="c1" style="--im:url(img/s1.webp);--ip:url(img/s1-p.webp)"><h2>Bare room</h2><p>The first visit takes about an hour and a half. We measure everything, and we ask who gets up first.</p></li>
+      <li class="c2" style="--im:url(img/s2.webp);--ip:url(img/s2-p.webp)"><h2>Floor</h2><p>Two or three weeks later you get a plan with two layouts.</p></li>
+      <li class="c3" style="--im:url(img/s3.webp);--ip:url(img/s3-p.webp)"><h2>Walls</h2><p>We draw what the joiner and the electrician need, and visit once a week while the work is going on.</p></li>
+      <li class="c4" style="--im:url(img/s4.webp);--ip:url(img/s4-p.webp)"><h2>Furniture</h2><p>We order it. If something arrives wrong, we send it back for you.</p></li>
+      <li class="c5" style="--im:url(img/s5.webp);--ip:url(img/s5-p.webp)"><h2>Evening</h2><p>Look at your samples at night with the lamps on. People often change the wall colour at that point.</p></li>
+      <li class="c6" id="palette" style="--im:url(img/s6.webp);--ip:url(img/s6-p.webp)">
+        <h2>Try other materials</h2>
+        <form id="pal"><fieldset class="sets"><legend class="vh">Colours</legend>
+          <label><input type="radio" name="set" value="pale" checked><span>Pale</span></label><label><input type="radio" name="set" value="warm"><span>Warm</span></label><label><input type="radio" name="set" value="dark"><span>Dark</span></label></fieldset>
+          <div class="chips" role="group" aria-label="Tap a sample to change only that one"></div>
+          <p class="ans" aria-live="polite"></p></form>
+      </li>
+    </ol>
+    <script>
+    // Where the picture stands, stop by stop: [size of a page point, left, top]. Wide screens: beside the words, on the lower edge. Tall ones: above the words, with the whole room if there is space for it.
+    // It runs before the first picture is painted; room.js draws with the same numbers.
+    (self.fit=q=>{const $=s=>document.querySelector(s),pin=$('.pin'),img=$('.still img'),W=pin.clientWidth,H=pin.clientHeight,tall=matchMedia('(max-aspect-ratio:19/20)').matches,
+      WIDE=[[364,1392],[380,1405],[372,1393],[372,1398],[370,1397],[369,1400]],   // left and right end of the room in the picture
+      TALL=[[100,-97,524,484,667,228],[96,-78,520,509,691,253],[61,-79,541,621,697,276],[71,2,524,668,643,335],[75,-138,526,519,687,208],[112,-43,485,492,634,250]],   // top of the sun's path, front corners left and right, middle
+      F=[...document.querySelectorAll('.caps li')].map((li,i)=>{const n=i>5?4:i,right=li.offsetLeft+li.offsetWidth;
+        if(!tall){const[l,r]=WIDE[n],s=Math.min(H/900,(W-right-44)/(r-l)),x=W-1440*s;   // against the right edge, where the boards come in from; on very wide screens nearer to the words once they are down
+          return[s,Math.max(n>0&&n<4?x+(n==2?6*s:0):Math.min(x,right+480-l*s),right+20-l*s),H-900*s]}
+        const[top,xl,yl,xr,yr,mid]=TALL[n],low=li.offsetTop+(i>5?-14:i?24:14);let s=W/390,x,e;
+        for(;;s*=.99){const w=W/s;x=195+(mid-195)*Math.min(1,(w-390)/280)-w/2;if(n>0&&n<4)x=Math.min(x,570-w);e=yl+(yr-yl)*(Math.min(x+w,xr)-xl)/(xr-xl);if(s*(e-top)<low-62||s<.2)break}
+        return[s,-x*s,Math.max(62-s*top,Math.min(low-s*e,(H-844*s)*.4))]}),[s,x,y]=q||F[0],[a,b,w,h]=tall?[-150,80,720,704]:[0,0,1440,900];
+      img.style.cssText=`width:${w*s}px;height:${h*s}px;transform:translate(${x+a*s}px,${y+b*s}px);visibility:visible`;return F})()
+    document.fonts?.addEventListener('loadingdone',()=>document.documentElement.classList.contains('live')||fit());   // the words get their real height with the web font
+    </script>
   </div>
+</section>
 
-  <section class="projects" id="projects" aria-label="Concept projects">
-    <div class="row row-1">
-    <article>
-      <picture><source media="(max-width:640px)" srcset="img/m-bay.jpg" width="1000" height="1100"><img src="img/room-bay.jpg" alt="Bedroom with a bay window, a white cotton bedspread, a trunk with a globe, large plants and a red patterned rug on oak boards" width="1100" height="1100" fetchpriority="high"></picture>
-      <h3>Bedroom with a bay window</h3>
-      <dl>
-        <div><dt>Size</dt><dd>18&nbsp;m²</dd></div>
-        <div><dt>Materials</dt><dd>Oak strip floor, white cotton, rattan blinds, one old wool rug</dd></div>
-        <div><dt>Status</dt><dd>Concept project</dd></div>
-      </dl>
-      <a class="go" href="#palette" data-room="bedroom" data-mood="warm">Try a warm bedroom palette</a>
-    </article>
-    <article>
-      <picture><source media="(max-width:640px)" srcset="img/m-garden.jpg" width="820" height="1094"><img src="img/room-garden.jpg" alt="Narrow living room with a pale corner sofa, a round oak table and glass doors onto a small courtyard" width="1100" height="1467"></picture>
-      <h3>Living room onto a courtyard</h3>
-      <dl>
-        <div><dt>Size</dt><dd>21&nbsp;m², only 3.1&nbsp;m wide</dd></div>
-        <div><dt>Materials</dt><dd>Grey boards, pale linen, round oak table</dd></div>
-        <div><dt>Status</dt><dd>Concept project</dd></div>
-      </dl>
-      <a class="go" href="#palette" data-room="living" data-mood="pale">Try a pale living room palette</a>
-    </article>
-    </div>
-    <article class="p-kitchen">
-      <img src="img/room-kitchen.jpg" alt="Kitchen with full-height oak cabinets, black worktops and an island under a steel hood" width="1100" height="733" loading="lazy">
-      <div>
-        <h3>Oak and black stone kitchen</h3>
-        <dl>
-          <div><dt>Size</dt><dd>16&nbsp;m² with an island</dd></div>
-          <div><dt>Materials</dt><dd>Oak veneer, honed black granite, brushed steel</dd></div>
-          <div><dt>Status</dt><dd>Concept project</dd></div>
-        </dl>
-        <p>The tall wall holds the ovens, the fridge and all the food, so the island only has a hob and two drawers of pans.</p>
-        <a class="go" href="#palette" data-room="kitchen" data-mood="dark">Try a dark kitchen palette</a>
-      </div>
-    </article>
-    <div class="row row-2">
-    <article>
-      <picture><source media="(max-width:640px)" srcset="img/m-loft.jpg" width="720" height="1080"><img src="img/room-loft.jpg" alt="Double-height living room at dusk with a large corner sofa and one lit floor lamp" width="1100" height="1650" loading="lazy"></picture>
-      <h3>Double-height living room</h3>
-      <dl>
-        <div><dt>Size</dt><dd>34&nbsp;m², 5.2&nbsp;m high</dd></div>
-        <div><dt>Materials</dt><dd>Brown-grey limewash, wool, jute</dd></div>
-        <div><dt>Status</dt><dd>Concept project</dd></div>
-      </dl>
-    </article>
-    <article>
-      <picture><source media="(max-width:640px)" srcset="img/m-window.jpg" width="720" height="1080"><img src="img/room-window.jpg" alt="Old timber window with open books on the ledge and trees outside" width="1100" height="1650" loading="lazy"></picture>
-      <h3>Reading window</h3>
-      <dl>
-        <div><dt>Size</dt><dd>A ledge, 1.8&nbsp;m long</dd></div>
-        <div><dt>Materials</dt><dd>Repaired pine frame, new deep sill</dd></div>
-        <div><dt>Status</dt><dd>Concept project</dd></div>
-      </dl>
-    </article>
-    <div class="p-how">
-      <img class="phone" src="img/m-linen-light.jpg" alt="Sun through a window falling on a linen curtain and the back of a sofa" width="1080" height="1296" loading="lazy">
-      <h2>How a project runs</h2>
-      <p>We start with a visit. It takes about an hour and a half, we measure everything, and we ask dull questions about where the vacuum cleaner lives and who gets up first.</p>
-      <p>Two or three weeks later you get a plan with two layouts and a board with the actual materials on it. Keep the board at home for a week and look at it at night with the lamps on. People often change the wall colour at that point.</p>
-      <p>Then we draw what the joiner and electrician need, order the furniture, and visit once a week while the work is going on. If something arrives wrong, we send it back for you.</p>
-      <p>You can also stop after the board and do the rest yourself. That costs less, and it is on the fees table.</p>
-    </div>
-    </div>
-  </section>
+<section id="fees" class="fees wrap">
+  <h2>Fees</h2>
+  <form><fieldset class="rooms"><legend>Which room?</legend></fieldset></form>
+  <div class="bill" aria-live="polite"><div><b>$1,400</b><span>Plan and sample board</span></div><div><b>$2,300</b><span>With working drawings</span></div><div><b>$4,200</b><span>Start to finish</span></div><p>For a living room, usually 10 weeks. You can stop after the board and do the rest yourself.</p></div>
+  <p class="note">Fees are per room and do not include furniture or building work. A second room at the same time is a third less, because we only measure and set up once. All fees on this page are samples.</p>
+</section>
 
-  <section class="palette" id="palette" aria-labelledby="pal-h">
-    <h2 id="pal-h">Try a palette</h2>
-    <div class="pal-pick">
-      <fieldset id="pl-room">
-        <legend>Room</legend>
-        <label><input type="radio" name="room" value="living" checked><span>Living room</span></label>
-        <label><input type="radio" name="room" value="kitchen"><span>Kitchen</span></label>
-        <label><input type="radio" name="room" value="bedroom"><span>Bedroom</span></label>
-        <label><input type="radio" name="room" value="office"><span>Small office</span></label>
-      </fieldset>
-      <fieldset id="pl-mood">
-        <legend>Colours</legend>
-        <label><input type="radio" name="mood" value="pale" checked><span>Pale</span></label>
-        <label><input type="radio" name="mood" value="warm"><span>Warm</span></label>
-        <label><input type="radio" name="mood" value="dark"><span>Dark</span></label>
-      </fieldset>
-    </div>
-
-    <div class="drawing" id="pl-draw" aria-hidden="true">
-      <svg data-v="living" viewBox="0 0 960 430">
-        <rect class="c1" width="960" height="352"/><rect class="c2" y="352" width="960" height="78"/><path class="ln" d="M0 340H960M0 352H960"/>
-        <g class="ln"><rect x="96" y="56" width="196" height="200" fill="#F5F7F5"/><path d="M194 56V256M96 126H292"/><path d="M84 256H304"/></g>
-        <path class="c4 ln" d="M62 40H112C108 150 118 250 108 346H58C66 250 56 150 62 40Z"/><path class="c4 ln" d="M276 40H326C332 150 322 250 330 346H280C270 250 280 150 276 40Z"/>
-        <path class="ln" d="M46 40H342M78 44C76 150 82 250 76 346M95 44C93 150 100 250 93 346M293 44C296 150 290 250 297 346M310 44C313 150 307 250 314 346"/>
-        <g class="ln"><rect x="470" y="82" width="124" height="92" fill="#F1F1ED"/><path fill="none" d="M470 150L508 118L536 140L560 122L594 150"/><rect x="614" y="98" width="62" height="76" fill="#F1F1ED"/></g>
-        <g class="c3 ln"><path d="M424 226Q424 214 436 214H716Q728 214 728 226V300H424Z"/><path d="M400 252Q400 242 412 242H424Q436 242 436 252V330H400Z"/><path d="M716 252Q716 242 728 242H740Q752 242 752 252V330H716Z"/><path d="M436 268H716V330H436Z"/><path d="M576 218V298" fill="none"/></g>
-        <path class="ln" d="M436 298H716M576 268V298M412 330V350M740 330V350"/>
-        <path class="c5 ln" d="M452 238L492 230L500 266L458 270Z"/>
-        <g class="c5 ln"><path d="M790 122H838L852 168H776Z"/><path d="M812 168H816V344H812ZM792 344H836V350H792Z"/></g>
-        <g class="c5 ln"><path d="M352 272H392V279H352ZM356 279H360V350H356ZM384 279H388V350H384Z"/></g>
-        <path class="c4 ln" d="M392 372H776L818 412H350Z"/>
-      </svg>
-      <svg data-v="kitchen" viewBox="0 0 960 430" hidden>
-        <rect width="960" height="352" fill="#EFF0ED"/><rect class="c4" y="352" width="960" height="78"/><path class="ln" d="M0 352H960M120 352L70 430M300 352L268 430M480 352V430M660 352L692 430M840 352L890 430"/>
-        <rect class="c3" x="266" y="142" width="654" height="104"/><path class="ln thin" d="M266 168H920M266 194H920M266 220H920M318 142V246M370 142V246M422 142V246M474 142V246M526 142V246M578 142V246M630 142V246M682 142V246M734 142V246M786 142V246M838 142V246M890 142V246"/>
-        <g class="c1 ln"><rect x="40" y="36" width="113" height="304"/><rect x="153" y="36" width="113" height="304"/><rect x="266" y="36" width="104" height="106"/><rect x="370" y="36" width="104" height="106"/><rect x="474" y="36" width="104" height="106"/></g>
-        <g class="ln"><rect x="166" y="112" width="87" height="66" fill="#2B2E30"/><rect x="166" y="184" width="87" height="66" fill="#2B2E30"/><rect x="640" y="30" width="250" height="112" fill="#F8FAF9"/><path d="M765 30V142"/></g>
-        <g class="c1 ln"><rect x="266" y="260" width="131" height="80"/><rect x="397" y="260" width="131" height="80"/><rect x="528" y="260" width="131" height="80"/><rect x="659" y="260" width="131" height="80"/><rect x="790" y="260" width="130" height="80"/><path d="M397 286H528M397 312H528" fill="none"/></g>
-        <rect x="40" y="340" width="880" height="12" fill="#2B2E30"/>
-        <rect class="c2 ln" x="262" y="246" width="662" height="14"/>
-        <g class="c5 ln"><path d="M738 246V196Q738 178 756 178T774 196V204H767V196Q767 185 756 185T745 196V246Z"/><rect x="140" y="170" width="5" height="60"/><rect x="161" y="260" width="5" height="50"/><rect x="306" y="268" width="52" height="5"/><rect x="437" y="268" width="52" height="5"/><rect x="437" y="294" width="52" height="5"/><rect x="437" y="320" width="52" height="5"/><rect x="568" y="268" width="52" height="5"/><rect x="699" y="268" width="52" height="5"/><rect x="830" y="268" width="52" height="5"/><rect x="183" y="118" width="53" height="4"/><rect x="183" y="190" width="53" height="4"/></g>
-        <g class="ln"><path d="M598 246V222H634V246ZM606 222V214H626V222" fill="#F1F1ED"/><path d="M322 246V226Q322 222 326 222H338Q342 222 342 226V246Z" fill="#F1F1ED"/></g>
-      </svg>
-      <svg data-v="bedroom" viewBox="0 0 960 430" hidden>
-        <rect class="c1" width="960" height="352"/><rect y="352" width="960" height="78" fill="#BDB4A5"/><path class="ln" d="M0 340H960M0 352H960M0 378H960M0 404H960"/>
-        <g class="ln"><rect x="732" y="52" width="150" height="196" fill="#F5F7F5"/><path d="M807 52V248M732 120H882"/></g>
-        <path class="c4 ln" d="M692 36H752C748 140 758 244 750 348H688C696 244 686 140 692 36Z"/><path class="c4 ln" d="M862 36H922C928 140 918 244 926 348H864C856 244 866 140 862 36Z"/>
-        <path class="ln" d="M672 36H940M712 40C710 140 716 244 710 346M732 40C730 140 737 244 730 346M882 40C885 140 879 244 886 346M902 40C905 140 899 244 906 346"/>
-        <rect class="c2 ln" x="226" y="150" width="380" height="170"/><path class="ln" d="M321 150V240M416 150V240M511 150V240"/>
-        <g class="c3 ln"><path d="M256 232Q256 206 276 206H388Q404 206 404 232V262H256Z"/><path d="M428 232Q428 206 444 206H556Q576 206 576 232V262H428Z"/><path d="M236 262Q236 246 252 246H580Q596 246 596 262V336H236Z"/></g>
-        <path class="c4 ln" d="M234 288H598V336H234Z"/><path class="ln" d="M248 336V350M584 336V350"/>
-        <g class="ln" fill="#8A7660"><rect x="140" y="266" width="66" height="74"/><rect x="626" y="266" width="54" height="74"/></g><path class="ln" d="M140 302H206M626 302H680M148 340V350M198 340V350M632 340V350M674 340V350"/>
-        <g class="c5 ln"><path d="M156 194H190L200 228H146Z"/><path d="M171 228H175V262H171ZM160 262H186V266H160Z"/><path d="M637 194H669L679 228H627Z"/><path d="M651 228H655V262H651ZM640 262H666V266H640Z"/></g>
-        <g class="ln"><rect x="346" y="44" width="140" height="76" fill="#F1F1ED"/><path fill="none" d="M346 98C380 70 400 104 430 84S470 86 486 76"/></g>
-      </svg>
-      <svg data-v="office" viewBox="0 0 960 430" hidden>
-        <rect class="c1" width="960" height="352"/><rect y="352" width="960" height="78" fill="#BDB4A5"/><path class="ln" d="M0 340H960M0 352H960M0 378H960M0 404H960"/>
-        <rect class="c3 ln" x="52" y="36" width="300" height="314"/>
-        <g class="ln" fill="#00000026"><rect x="60" y="44" width="138" height="66"/><rect x="206" y="44" width="138" height="66"/><rect x="60" y="118" width="138" height="66"/><rect x="206" y="118" width="138" height="66"/><rect x="60" y="192" width="138" height="66"/><rect x="206" y="192" width="138" height="66"/></g>
-        <g class="ln" fill="#EDEBE4"><path d="M70 62H80V110H70ZM80 56H92V110H80ZM92 66H101V110H92ZM101 60H115V110H101ZM216 132H230V184H216ZM230 140H240V184H230ZM240 134H254V184H240ZM78 210H128V258H78ZM262 210H272V258H262ZM272 204H286V258H272ZM286 212H296V258H286ZM296 208H308V258H296ZM308 214H330V258H308Z"/><path d="M260 110Q252 84 270 80H286Q304 84 296 110Z"/></g>
-        <path class="ln" d="M202 266V350M60 266H344M186 300V316M218 300V316"/>
-        <rect class="c5 ln" x="500" y="60" width="250" height="126"/>
-        <g class="ln" fill="#F4F4F0"><rect x="522" y="78" width="56" height="42"/><rect x="592" y="74" width="44" height="60"/><rect x="654" y="86" width="72" height="50"/><rect x="530" y="134" width="40" height="36"/></g>
-        <path class="c2 ln" d="M434 244H872V258H434ZM446 258H458L454 350H448ZM848 258H860L858 350H852Z"/>
-        <rect class="c2 ln" x="744" y="258" width="104" height="38"/><path class="ln" d="M786 276H806"/>
-        <g class="c5 ln"><path d="M812 244V240H850V244ZM828 240L804 190L807 188L833 240ZM770 206L806 180L812 192L782 218Z"/></g>
-        <g class="ln"><rect x="560" y="178" width="92" height="56" fill="#2B2E30"/><path d="M598 234H614V244H598Z" fill="#2B2E30"/></g>
-        <g class="c4 ln"><path d="M556 214Q556 204 568 204H646Q658 204 658 214V278H556Z"/><path d="M546 284H668V300H546Z"/></g>
-        <path class="ln" d="M607 300V330M566 346L607 328L648 346M560 346H572M642 346H654M596 278V284M618 278V284"/>
-      </svg>
-    </div>
-
-    <div class="board phone" id="pl-board"></div>
-    <p class="board-foot phone"><span id="pl-name" aria-live="polite">Tap a sample to pick it up</span> <button type="button" id="pl-lamp" aria-pressed="false">Lamps on</button></p>
-
-    <ul class="swatches" id="pl-sw" aria-live="polite"></ul>
-
-    <div class="pal-out">
-      <div>
-        <h3 id="pl-weeks"></h3>
-        <div class="run phone" id="pl-run" aria-hidden="true"></div>
-        <table class="weeks"><tbody id="pl-tl"></tbody></table>
-      </div>
-      <div>
-        <h3>What you would get</h3>
-        <ul id="pl-del"></ul>
-      </div>
-    </div>
-  </section>
-
-  <section class="fees" id="fees">
-    <h2>Fees</h2>
-    <div class="fees-in">
-      <p>Fees are per room and do not include furniture or building work. If you do two rooms at once, the second one is a third less, because we only measure and set up once. All fees on this page are samples.</p>
-      <table>
-        <thead><tr><th scope="col">Room</th><th scope="col">Plan and sample board</th><th scope="col">With working drawings</th><th scope="col">Start to finish</th><th scope="col">Usual time</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">Living room</th><td data-l="Plan and sample board">$1,400</td><td data-l="With working drawings">$2,300</td><td data-l="Start to finish">$4,200</td><td data-l="Usual time">10 weeks</td></tr>
-          <tr><th scope="row">Kitchen</th><td data-l="Plan and sample board">$1,900</td><td data-l="With working drawings">$3,600</td><td data-l="Start to finish">$6,800</td><td data-l="Usual time">13 weeks</td></tr>
-          <tr><th scope="row">Bedroom</th><td data-l="Plan and sample board">$1,100</td><td data-l="With working drawings">$1,800</td><td data-l="Start to finish">$3,300</td><td data-l="Usual time">8 weeks</td></tr>
-          <tr><th scope="row">Small office</th><td data-l="Plan and sample board">$900</td><td data-l="With working drawings">$1,500</td><td data-l="Start to finish">$2,600</td><td data-l="Usual time">7 weeks</td></tr>
-          <tr><th scope="row">Hall and stairs</th><td data-l="Plan and sample board">$800</td><td data-l="With working drawings">$1,400</td><td data-l="Start to finish">$2,400</td><td data-l="Usual time">6 weeks</td></tr>
-          <tr><th scope="row">Whole flat, up to 80&nbsp;m²</th><td data-l="Plan and sample board">$3,900</td><td data-l="With working drawings">$7,200</td><td data-l="Start to finish">$13,500</td><td data-l="Usual time">5 to 6 months</td></tr>
-          <tr><th scope="row">One visit, no drawings</th><td data-l="One visit" colspan="3">$180 for an hour and a half at your home, taken off the fee if you go ahead</td><td data-l="Usual time">Same week</td></tr>
-        </tbody>
-      </table>
-    </div>
-  </section>
-
-  <section class="studio" id="studio">
-    <picture><source media="(max-width:640px)" srcset="img/m-drawing.jpg" width="1000" height="1080"><img src="img/studio-drawing.jpg" alt="Person drawing a floor plan by hand at a wooden desk" width="1100" height="1651" loading="lazy"></picture>
-    <div>
-      <h2>Visit the studio</h2>
+<section id="studio" class="studio">
+  <picture><source srcset="img/evening-p.webp" media="(max-width:760px)"><img src="img/evening.webp" alt="The same living room in the evening, lit by a floor lamp and a green pendant" loading="lazy" width="1800" height="1000"></picture>
+  <div class="wrap">
+    <h2>Visit the studio</h2>
+    <div class="cols">
       <p>First meetings are an hour at the studio or on a video call. Bring phone photos of the room, taken from each corner, and a rough plan with the length of every wall. If there is a sofa or a table that has to stay, measure that too.</p>
-      <p>Sample books are out on the big table from Monday to Thursday. You are welcome to come and handle them, but please book so somebody is free.</p>
-      <table class="hours">
-        <caption>Opening hours</caption>
-        <tr><th scope="row">Monday to Thursday</th><td>10 am to 6 pm, by appointment</td></tr>
-        <tr><th scope="row">Friday</th><td>Out on site visits</td></tr>
-        <tr><th scope="row">Saturday and Sunday</th><td>Closed</td></tr>
-      </table>
-      <address>Studio 2, 4 Example Yard, Norra Quarter<br>(a made-up address)</address>
+      <dl><div><dt>Monday to Thursday</dt><dd>10 am to 6 pm, by appointment</dd></div><div><dt>Friday</dt><dd>Out on site visits</dd></div><div><dt>Saturday and Sunday</dt><dd>Closed</dd></div></dl>
+      <address>Studio 2, 4 Example Yard, Norra Quarter (a made-up address)</address>
     </div>
-  </section>
+  </div>
+</section>
 </main>
-
-<footer>
-  <p><strong>Atelier Norra is a fictional demo, not a real business.</strong> The name, address, hours, projects and fees are samples.</p>
-  <p>Photos from <a href="https://unsplash.com">Unsplash</a>, listed in CREDITS.txt. Website by <a href="https://heipisinging.com/shop">heipisinging.com</a>.</p>
+<footer class="wrap">
+  <p>Atelier Norra is a fictional demo, not a real business. The name, address, hours, projects and fees are samples.</p>
+  <p>The room is our own 3D model. Wood and linen textures are listed in <a href="CREDITS.txt">CREDITS.txt</a>. Website by <a href="https://heipisinging.com/shop">heipisinging.com</a>.</p>
 </footer>
-<dialog class="room" id="room" aria-label="Rooms">
-  <div class="track" tabindex="0"></div>
-  <div class="cap" aria-live="polite"></div>
-  <button type="button" aria-label="Close"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4l16 16M20 4L4 20"/></svg></button>
-</dialog>
-<script src="planner.js?v=3" defer></script>
+<script src="lenis.min.js" defer></script>
+<script src="smooth.js" defer></script>
+<script src="tool.js?v=8" defer></script>
+<script src="room.js?v=8" defer></script>
 </body>
 </html>

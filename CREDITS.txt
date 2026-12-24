@@ -1,9 +1,15 @@
 Atelier Norra: fictional demo (interior design studio)
 
-Photos: Unsplash License (free for commercial use, no attribution required; credited anyway)
-https://unsplash.com/license
-Downloaded 2026-12-21. All are free (non-Unsplash+) photos. No AI-generated images.
+The living room is a 3D model made for this page. All its pictures were calculated in Blender
+beforehand and are played back by room.js. No AI-generated images.
 
+Wood grain and linen weave: Poly Haven, CC0 (laminate_floor_02, oak_veneer_01, rough_linen)
+https://polyhaven.com/license
+Lenis: MIT License.
+Font: Familjen Grotesk (SIL Open Font License, via Google Fonts)
+
+Photos from the earlier version, no longer used on the page: Unsplash License
+https://unsplash.com/license
 hero.jpg            / @insideweather     / https://unsplash.com/photos/UxqlfigH6oE
 studio-drawing.jpg  / @ryanancill        / https://unsplash.com/photos/nGsVMkRatgM
 room-garden.jpg     / @erikaosberg       / https://unsplash.com/photos/nLqdo69GFy4
@@ -12,5 +18,3 @@ room-window.jpg     / @mrrrk_smith       / https://unsplash.com/photos/P6uqpNyXc
 room-bay.jpg        / @timothybuck       / https://unsplash.com/photos/psrloDbaZc8
 room-loft.jpg       / @rpnickson         / https://unsplash.com/photos/rEJxpBskj3Q
 mat-linen.jpg       / @mathildelangevin  / https://unsplash.com/photos/LdPzzJcrPLM
-
-Font: Familjen Grotesk (SIL Open Font License, via Google Fonts)
