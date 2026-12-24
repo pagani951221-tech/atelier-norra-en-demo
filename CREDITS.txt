@@ -18,3 +18,16 @@ room-window.jpg     / @mrrrk_smith       / https://unsplash.com/photos/P6uqpNyXc
 room-bay.jpg        / @timothybuck       / https://unsplash.com/photos/psrloDbaZc8
 room-loft.jpg       / @rpnickson         / https://unsplash.com/photos/rEJxpBskj3Q
 mat-linen.jpg       / @mathildelangevin  / https://unsplash.com/photos/LdPzzJcrPLM
+
+Photo version (s-photo.html), photographs in ph/: Unsplash, Unsplash License (https://unsplash.com/license), downloaded 2026-12-24
+window    /                  https://unsplash.com/photos/THR4LzUUUYA
+hero      / @insideweather / https://unsplash.com/photos/UxqlfigH6oE
+chair     /                  https://unsplash.com/photos/al0srakHkkY
+empty     /                  https://unsplash.com/photos/4YhNRgL59Fc
+boards    /                  https://unsplash.com/photos/Q9ttGXgFYFk
+orange    /                  https://unsplash.com/photos/vanw5CHUOE8
+sofa      /                  https://unsplash.com/photos/OtXADkUh3-I
+tan       /                  https://unsplash.com/photos/L7EwHkq1B2s
+room-loft / @rpnickson     / https://unsplash.com/photos/rEJxpBskj3Q
+sun       /                  https://unsplash.com/photos/SRZcOAERBUQ
+They are cropped; plain backgrounds are widened, and some subjects are also used as a cut-out in front of the words. chair: an empty frame on the wall painted out. No AI-generated images.
